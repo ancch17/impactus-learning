@@ -44,6 +44,17 @@
   <link rel="stylesheet" href="css/style.css?v=espresso-v1">
   <link rel="icon" type="image/x-icon" href="favicon.ico">
   <link rel="apple-touch-icon" href="images/apple-touch-icon.png">
+  <style>
+    /* Andrew's IAPP certification, upfront under the hero buttons (Andrew, 12 Dec 2026). Porcelain & Cobalt, light and dark. */
+    .hero__cred{display:inline-flex;align-items:center;gap:12px;height:60px;margin-top:var(--space-5,20px);padding:0 20px 0 6px;border:1px solid var(--color-divider-strong);border-radius:3px;background:var(--color-surface);color:var(--color-text);text-decoration:none;box-shadow:0 14px 30px -22px rgba(14,26,58,.45);transition:border-color .2s,box-shadow .2s;}
+    .hero__cred:hover{border-color:var(--color-accent);box-shadow:0 18px 36px -22px rgba(31,63,191,.55);}
+    .hero__cred>img{width:80px;height:80px;margin:-12px 0 -12px -4px;flex:none;filter:drop-shadow(0 6px 10px rgba(14,26,58,.25));transition:transform .5s cubic-bezier(.2,.7,.2,1);}
+    [data-theme="dark"] .hero__cred>img{filter:drop-shadow(0 0 1px rgba(255,255,255,.45)) drop-shadow(0 8px 16px rgba(0,0,0,.5));}
+    .hero__cred:hover>img{transform:rotate(-6deg) scale(1.06);}
+    .hero__cred b{display:block;font-family:var(--font-display);font-weight:400;font-size:22px;line-height:1.1;white-space:nowrap;}
+    .hero__cred small{display:block;font-family:var(--font-body);font-size:13.5px;color:var(--color-text-muted);margin-top:2px;white-space:nowrap;}
+    @media(max-width:620px){.hero__cred{display:flex;width:100%;height:62px;}}
+  </style>
 </head>
 <body class="t-cobalt">  <!-- Porcelain & Cobalt: this page's own colour (Andrew, 9 Dec 2026) -->
 
@@ -99,6 +110,12 @@
           <a href="https://wa.me/6593942524?text=Hi%20Andrew%2C%20I%20would%20like%20to%20enquire%20about%20customized%20training%20for%20my%20organization." class="btn btn--primary btn--lg" target="_blank" rel="noopener">WhatsApp Dr. Andrew</a>
           <a href="#the-day" class="btn btn--outline btn--lg">See the day</a>
         </div>
+        <!-- His IAPP certification upfront, as on the four course pages (Andrew, 12 Dec 2026). Badge cut from his IAPP certificate
+             (effective 3 Feb 2026, expires 28 Feb 2028); not redrawn or recoloured. No verify link exists (Andrew, 12 Dec 2026). -->
+        <a class="hero__cred" href="about.html#credentials" data-ga-event="cta_click" data-ga-label="credentials_aigp" data-ga-location="hero">
+          <img src="images/cred-iapp-aigp.png" alt="Certified AI Governance Professional (AIGP): IAPP badge" width="440" height="440">
+          <span><b>AI Governance Professional</b><small>Your trainer is certified by the IAPP</small></span>
+        </a>
       </div>
       <div class="page-hero__media">
         <div class="spec" id="spec">
