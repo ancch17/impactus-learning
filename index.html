@@ -46,6 +46,17 @@
   <link rel="stylesheet" href="css/style.css?v=espresso-v1">
   <link rel="icon" type="image/x-icon" href="favicon.ico">
   <link rel="apple-touch-icon" href="images/apple-touch-icon.png">
+  <style>
+    /* Andrew's IAPP certification in the hero, as on the course pages (Andrew, 12 Dec 2026). The hero is espresso in both themes. */
+    .hx__acts .hero__cred{flex-basis:auto;}
+    .hero__cred{display:inline-flex;align-items:center;gap:12px;height:62px;padding:0 20px 0 6px;border:1px solid rgba(var(--gold-rgb),.45);border-radius:3px;background:rgba(var(--bone-rgb),.05);color:var(--bone);text-decoration:none;transition:border-color .2s,background .2s;}
+    .hero__cred:hover{border-color:var(--color-gold);background:rgba(var(--bone-rgb),.09);}
+    .hero__cred>img{width:80px;height:80px;margin:-12px 0 -12px -4px;flex:none;filter:drop-shadow(0 0 1px rgba(255,255,255,.4)) drop-shadow(0 8px 16px rgba(0,0,0,.5));transition:transform .5s cubic-bezier(.2,.7,.2,1);}
+    .hero__cred:hover>img{transform:rotate(-6deg) scale(1.06);}
+    .hero__cred b{display:block;font-family:var(--font-display);font-weight:400;font-size:22px;line-height:1.1;white-space:nowrap;}
+    .hero__cred small{display:block;font-family:var(--font-body);font-size:13.5px;color:var(--bone-2);margin-top:2px;white-space:nowrap;}
+    @media(max-width:620px){.hero__cred{display:flex;width:100%;}}
+  </style>
 </head>
 <body>
 
@@ -103,6 +114,12 @@
           <div class="hx__acts">
             <a href="https://events.impactuslearning.com/portal/" class="btn btn--primary btn--two" target="_blank" rel="noopener"><span class="rs2"><span class="rs2__a">Reserve Seat.</span> <span class="rs2__b">Book and Manage Courses.</span></span></a>
             <a href="#paths" class="hx__link">Explore the classes</a>
+            <!-- His IAPP certification, as on the course pages (Andrew, 12 Dec 2026). Badge cut from his IAPP certificate
+                 (effective 3 Feb 2026, expires 28 Feb 2028); not redrawn or recoloured. No verify link exists. -->
+            <a class="hero__cred" href="about.html#credentials" data-ga-event="cta_click" data-ga-label="credentials_aigp" data-ga-location="hero">
+              <img src="images/cred-iapp-aigp.png" alt="Certified AI Governance Professional (AIGP): IAPP badge" width="440" height="440">
+              <span><b>AI Governance Professional</b><small>Your trainer is certified by the IAPP</small></span>
+            </a>
           </div>
           <div class="hx__proof">
             <div class="hx__stat"><strong data-count="1400" data-suffix="+">0</strong><span>Professionals trained<br>by Dr Andrew Chew</span></div>
