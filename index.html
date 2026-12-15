@@ -56,6 +56,11 @@
     .hero__cred b{display:block;font-family:var(--font-display);font-weight:400;font-size:22px;line-height:1.1;white-space:nowrap;}
     .hero__cred small{display:block;font-family:var(--font-body);font-size:13.5px;color:var(--bone-2);margin-top:2px;white-space:nowrap;}
     @media(max-width:620px){.hero__cred{display:flex;width:100%;}}
+    /* Vendor certification badge in the top-right ring of the Claude and Copilot course cards (Andrew, 15 Dec 2026) */
+    .crs__badge{position:absolute;z-index:1;right:40px;top:40px;width:104px;height:104px;pointer-events:none;filter:drop-shadow(0 10px 18px rgba(0,0,0,.38));transition:transform .6s cubic-bezier(.2,.7,.2,1);}
+    .crs__c--copilot .crs__badge{filter:drop-shadow(0 10px 16px rgba(110,80,20,.22));}
+    a.crs__c:hover .crs__badge{transform:rotate(-6deg) scale(1.06);}
+    @media(max-width:820px){.crs__badge{right:30px;top:30px;width:80px;height:80px;}}
   </style>
 </head>
 <body>
@@ -600,6 +605,7 @@
            The 3-hour Fundamentals classes are one quiet line each, not a second button (Andrew, 9 Dec 2026). -->
       <div class="crs">
         <a class="crs__c crs__c--claude" href="https://events.impactuslearning.com/claudemasterclass/" data-animate>
+          <img class="crs__badge" src="images/cred-claude-certified-associate.png" alt="Your trainer is a Claude Certified Associate (Anthropic)" title="Your trainer is a Claude Certified Associate" width="264" height="264" loading="lazy">
           <span class="crs__k">Full day, face-to-face</span>
           <span class="crs__n">Master Claude</span>
           <em>Agentic AI Masterclass</em>
@@ -616,6 +622,7 @@
           <span class="crs__f">Overseas? ChatGPT Fundamentals: 3 hours, live online.</span>
         </a>
         <a class="crs__c crs__c--copilot" href="https://events.impactuslearning.com/copilot/" data-animate>
+          <img class="crs__badge" src="images/cred-microsoft-ai-business-professional.png" alt="Your trainer is Microsoft Certified: AI Business Professional" title="Your trainer is Microsoft Certified: AI Business Professional" width="264" height="264" loading="lazy">
           <span class="crs__k">Full day, face-to-face</span>
           <span class="crs__n">Master Copilot</span>
           <em>AI for Everyday Work</em>
